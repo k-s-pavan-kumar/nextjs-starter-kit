@@ -18,3 +18,7 @@
 - 🧩 Component library-ready (integrate your UI kit easily)
 
 ---
+❤️ Support
+
+If you liked the project, I will appreciate if you leave a star. 🌟😊
+**Created by:** [k-s-pavan-kumar](https://github.com/k-s-pavan-kumar) 
